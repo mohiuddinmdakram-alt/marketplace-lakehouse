@@ -5,3 +5,5 @@ Kafka -> Spark Structured Streaming -> Delta (bronze/silver/gold) -> dbt -> dash
 with LLM-enriched reviews, Airflow orchestration, CI/CD (dev/prod) and GDPR erasure.
 
 Status: in progress
+
+Goal: production-grade portfolio project (tests, CI/CD, monitoring, GDPR).
